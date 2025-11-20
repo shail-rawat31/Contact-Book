@@ -1,0 +1,1 @@
+[2025-11-20 17:42:36.335828] | SampleError | This is a sample logged error.
